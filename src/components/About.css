@@ -1,0 +1,53 @@
+* {
+  font-family: Poppins;
+}
+
+.about {
+  width: 100%;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.content {
+  margin: auto;
+  max-width: 1000px;
+}
+
+.about-title {
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 24px 0 0;
+  text-align: center;
+}
+
+hr {
+  background-color: gold;
+  height: 3px;
+  width: 100%;
+}
+
+.desc {
+  font-size: 18px;
+  margin: 20px 0;
+  text-align: justify;
+  /* max-width: 1200px; */
+}
+
+/* Light Theme */
+.home-light {
+  min-height: 100vh;
+  background-color: #ececec;
+  color: black;
+}
+
+/* Dark Theme */
+.home-dark {
+  min-height: 100vh;
+  background-color: #393939;
+  color: white;
+}
+
+/* Optional transition for smooth effect */
+.home-dark, .home-light {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
